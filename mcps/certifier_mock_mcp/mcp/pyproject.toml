@@ -1,0 +1,9 @@
+[project]
+name = "certifier_mock_mcp"
+version = "0.1.0"
+description = "Dice Roll Certification MCP Server"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mcp>=1.5.0"
+]

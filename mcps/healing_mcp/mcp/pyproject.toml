@@ -1,0 +1,9 @@
+[project]
+name = "healing_mcp"
+version = "0.1.0"
+description = "D&D Healing Spell MCP Server"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mcp>=1.5.0"
+]
